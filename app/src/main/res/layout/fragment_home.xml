@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/black_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_height="6dp"
+        android:layout_width="24dp"
+        android:text="Daily Motivation ✨"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#263238"
+        android:layout_marginBottom="24dp"/>
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/logooo" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="30dp"
+        android:text="Choose Your Motivation Path For Today!"
+        android:textColor="@color/violet"
+        tools:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnLife"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="30dp"
+        android:backgroundTint="#7E57C2"
+        android:text="🌱 Life"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnLove"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="30dp"
+        android:backgroundTint="#EC407A"
+        android:text="❤️ Love"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnSuccess"
+        android:text="🏆 Success"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#008080"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
